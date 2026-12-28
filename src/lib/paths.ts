@@ -22,7 +22,7 @@ export function dishUrl(slug: string): string {
 }
 
 export function absoluteUrl(path: string, site: URL | undefined): string {
-  const origin = site?.origin ?? "https://mhmd-7sn.github.io";
+  const origin = site?.origin ?? "https://sujeosushi.com";
   const relative = path.startsWith("http") ? path : withBase(path);
   return new URL(relative, origin).href;
 }

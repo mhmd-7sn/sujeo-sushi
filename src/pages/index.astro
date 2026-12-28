@@ -11,6 +11,21 @@ const title = `${siteMenu.restaurant} · ${siteMenu.tagline}`;
 <BaseLayout title={title} activeSection={sections[0]?.slug}>
   <CategoryNav slot="nav" linkMode="hash" activeSection={sections[0]?.slug} />
 
+  <section class="hero" aria-label="SUJEO storefront">
+    <img
+      src={assetUrl("images/hero-storefront.webp")}
+      alt="SUJEO storefront with the illuminated SUJEO sign above the entrance"
+      width="1280"
+      height="960"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+    />
+    <p class="visit">
+      <a href="https://maps.app.goo.gl/ZVNoT7SX22QouRWu5?g_st=ic" target="_blank" rel="noopener noreferrer">Come visit us</a>
+    </p>
+  </section>
+
   {
     sections.map((section, sectionIndex) => {
       const banners = [section.banner, ...(section.additionalBanners ?? [])].filter(

@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-The dev server and production build use the GitHub Pages base path `/sujeo-sushi`. Open `http://localhost:4321/sujeo-sushi/`.
+The site is served from the root path. Open `http://localhost:4321/`.
 
 ## Production build
 
@@ -20,11 +20,11 @@ npm run preview
 
 ## GitHub Pages
 
-The site is published at https://mhmd-7sn.github.io/sujeo-sushi/.
+The site is published at https://sujeosushi.com.
 
-Pushes to `main` run [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the Astro site and deploys it with GitHub Actions. Pages is already set to use GitHub Actions as the source.
+Pushes to `main` run [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the Astro site and deploys it with GitHub Actions. [`public/CNAME`](public/CNAME) contains `sujeosushi.com`.
 
-To move the site to a custom domain later, change `BASE_PATH` in [`src/config.ts`](src/config.ts) to `"/"`. Do not add a `CNAME` file unless that domain is ready.
+The base path and site URL live in [`src/config.ts`](src/config.ts). `BASE_PATH` is `"/"` for the custom domain. DNS and GitHub Pages domain settings are managed separately.
 
 ## Updating the menu
 
