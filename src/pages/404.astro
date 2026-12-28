@@ -1,0 +1,13 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CategoryNav from "../components/CategoryNav.astro";
+import { menuUrl } from "../lib/paths";
+---
+
+<BaseLayout title="Page not found · SUJEO" description="This SUJEO menu page could not be found.">
+  <CategoryNav slot="nav" linkMode="menu" />
+  <div class="missing">
+    <h1>NOT FOUND</h1>
+    <a href={menuUrl()}>BACK TO THE MENU</a>
+  </div>
+</BaseLayout>

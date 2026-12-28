@@ -1,0 +1,110 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CategoryNav from "../components/CategoryNav.astro";
+import DishPhoto from "../components/DishPhoto.astro";
+import { dishCountLabel, imageSize, sections, siteMenu } from "../lib/menu";
+import { assetUrl, dishUrl } from "../lib/paths";
+
+const title = `${siteMenu.restaurant} · ${siteMenu.tagline}`;
+---
+
+<BaseLayout title={title} activeSection={sections[0]?.slug}>
+  <CategoryNav slot="nav" linkMode="hash" activeSection={sections[0]?.slug} />
+
+  {
+    sections.map((section, sectionIndex) => {
+      const banners = [section.banner, ...(section.additionalBanners ?? [])].filter(
+        (banner): banner is string => Boolean(banner),
+      );
+      const splitFriedRoll = section.slug === "fried-roll" && banners.length > 1;
+      const firstGroup = splitFriedRoll ? section.items.slice(0, 6) : section.items;
+      const secondGroup = splitFriedRoll ? section.items.slice(6) : [];
+      const eagerSection = sectionIndex === 0;
+
+      const renderGrid = (items: typeof section.items, offset: number) => (
+        <div class="grid">
+          {items.map((item, index) => (
+            <a class="item" href={dishUrl(item.slug)}>
+              <div class="photo">
+                <DishPhoto
+                  image={item.image}
+                  name={item.name}
+                  eager={eagerSection && offset + index < 5}
+                />
+              </div>
+              <h3>{item.name}</h3>
+              <div class="price">
+                {item.price} {siteMenu.currency}
+              </div>
+            </a>
+          ))}
+        </div>
+      );
+
+      const renderBanner = (paths: string[], eager: boolean) => {
+        if (paths.length === 0) return null;
+        const wide = paths.length === 1 && paths[0].includes("/banner-");
+        const mobile = "bannerMobile" in section ? section.bannerMobile : undefined;
+        return (
+          <div class:list={["banner", wide ? "wide" : paths.length > 1 ? "pair" : "photo"]}>
+            {paths.map((path) => {
+              const size = imageSize(path);
+              const mobileSize = mobile ? imageSize(mobile) : undefined;
+              return wide && mobile ? (
+                <picture>
+                  <source
+                    media="(max-width: 720px)"
+                    srcset={assetUrl(mobile)}
+                    width={mobileSize?.width}
+                    height={mobileSize?.height}
+                  />
+                  <img
+                    src={assetUrl(path)}
+                    alt=""
+                    width={size?.width}
+                    height={size?.height}
+                    style={size ? `aspect-ratio: ${size.width} / ${size.height}` : undefined}
+                    loading={eager ? "eager" : "lazy"}
+                    decoding="async"
+                  />
+                </picture>
+              ) : (
+                <img
+                  src={assetUrl(path)}
+                  alt=""
+                  width={size?.width}
+                  height={size?.height}
+                  style={size ? `aspect-ratio: ${size.width} / ${size.height}` : undefined}
+                  loading={eager ? "eager" : "lazy"}
+                  decoding="async"
+                />
+              );
+            })}
+          </div>
+        );
+      };
+
+      return (
+        <section class="section" id={section.slug} aria-labelledby={`${section.slug}-title`}>
+          {splitFriedRoll ? renderBanner(banners.slice(0, 1), eagerSection) : renderBanner(banners, eagerSection)}
+          <div class:list={["shead", { plain: banners.length === 0 }]}>
+            <div>
+              <div class="jp" lang="ja">
+                {section.japaneseLabel}
+              </div>
+              <h2 id={`${section.slug}-title`}>{section.name}</h2>
+            </div>
+            <div class="meta">
+              <div class="note">{dishCountLabel(section.items.length)}</div>
+              {!splitFriedRoll && section.pieceCountNote ? <div class="note">{section.pieceCountNote}</div> : null}
+            </div>
+          </div>
+          {renderGrid(firstGroup, 0)}
+          {splitFriedRoll && section.pieceCountNote ? <p class="piece-note">{section.pieceCountNote}</p> : null}
+          {splitFriedRoll ? renderBanner(banners.slice(1), false) : null}
+          {splitFriedRoll ? renderGrid(secondGroup, 6) : null}
+        </section>
+      );
+    })
+  }
+</BaseLayout>

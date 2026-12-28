@@ -1,0 +1,32 @@
+---
+import { assetUrl } from "../lib/paths";
+
+interface Props {
+  image: string | null;
+  name: string;
+  eager?: boolean;
+  variant?: "card" | "detail";
+}
+
+const { image, name, eager = false, variant = "card" } = Astro.props;
+const placeholder = assetUrl("images/logo-kanji-bright.webp");
+---
+
+{
+  image ? (
+    <img
+      class="dish"
+      src={assetUrl(image)}
+      alt={name}
+      width="640"
+      height="640"
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      fetchpriority={eager && variant === "detail" ? "high" : undefined}
+    />
+  ) : (
+    <div class="ph" role="img" aria-label={`${name}, photo coming soon`}>
+      <img src={placeholder} alt="" width="120" height="108" loading={eager ? "eager" : "lazy"} decoding="async" />
+    </div>
+  )
+}

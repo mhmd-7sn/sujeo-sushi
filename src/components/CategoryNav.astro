@@ -1,0 +1,36 @@
+---
+import { navLabel, navThumb, sections } from "../lib/menu";
+import { assetUrl, menuUrl } from "../lib/paths";
+
+interface Props {
+  activeSection?: string;
+  linkMode?: "hash" | "menu";
+}
+
+const { activeSection, linkMode = "hash" } = Astro.props;
+---
+
+<div class="nav-wrap">
+  <nav class="nav" aria-label="Menu categories" data-nav data-link-mode={linkMode}>
+    {
+      sections.map((section) => {
+        const href = linkMode === "hash" ? `#${section.slug}` : menuUrl(section.slug);
+        const active = section.slug === activeSection;
+        const placeholder = !section.navThumbnail;
+        return (
+          <a
+            href={href}
+            data-section={section.slug}
+            class:list={[{ active }]}
+            aria-current={active ? "true" : undefined}
+          >
+            <span class:list={["th", { phk: placeholder }]}>
+              <img src={assetUrl(navThumb(section))} alt="" width="78" height="52" loading="eager" decoding="async" />
+            </span>
+            <span>{navLabel(section)}</span>
+          </a>
+        );
+      })
+    }
+  </nav>
+</div>
