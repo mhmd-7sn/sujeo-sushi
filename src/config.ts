@@ -1,8 +1,9 @@
 /**
- * GitHub Pages project path. Change this one value to "/" when the site
- * moves to a custom domain served from the origin root.
+ * Site base path. "/" serves the site from the origin root, which is what
+ * the custom domain https://sujeosushi.com uses. Change this one value if
+ * the site later moves to a different path.
  */
-export const BASE_PATH = "/sujeo-sushi";
+export const BASE_PATH = "/";
 
-/** Origin only. The public site URL is this origin plus BASE_PATH. */
-export const SITE_ORIGIN = "https://mhmd-7sn.github.io";
+/** Public site origin. */
+export const SITE_ORIGIN = "https://sujeosushi.com";
