@@ -1,0 +1,72 @@
+---
+import "../styles/global.css";
+import { absoluteUrl, assetUrl, withBase } from "../lib/paths";
+import { siteMenu } from "../lib/menu";
+
+interface Props {
+  title: string;
+  description?: string;
+  activeSection?: string;
+  image?: string;
+}
+
+const {
+  title,
+  description = `${siteMenu.restaurant} ${siteMenu.tagline}. Sushi, poke, noodles and more. Prices in EGP include 14% VAT.`,
+  activeSection,
+  image = "og.jpg",
+} = Astro.props;
+
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = absoluteUrl(image, Astro.site);
+const cursor = `url("${assetUrl("images/chopsticks-cursor-64.png")}") 6 10`;
+const pattern = `url("${assetUrl("images/background-pattern.webp")}")`;
+---
+
+<!doctype html>
+<html lang="en" style={`--chopstick-cursor: ${cursor}; --pattern: ${pattern};`}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="icon" href={assetUrl("favicon.ico")} sizes="any" />
+    <link rel="icon" type="image/png" href={assetUrl("favicon-32.png")} sizes="32x32" />
+    <link rel="apple-touch-icon" href={assetUrl("apple-touch-icon.png")} />
+    <link rel="stylesheet" href={assetUrl("fonts/fonts.css")} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:url" content={canonical.href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="theme-color" content="#0C0C0C" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <div class="page">
+      <header class="top">
+        <a class="brand" href={withBase("")}>
+          <img class="k" src={assetUrl("images/logo-kanji-bright.webp")} alt="" width="84" height="76" />
+          <img class="w" src={assetUrl("images/logo-wordmark-white.webp")} alt="SUJEO" width="160" height="31" />
+        </a>
+      </header>
+      <slot name="nav" />
+      <main id="content">
+        <slot />
+      </main>
+      <footer class="footer">
+        <img class="orn" src={assetUrl("images/corner-chopsticks.webp")} alt="" width="52" height="54" />
+        <p>{siteMenu.footerNote}</p>
+        <img class="orn" src={assetUrl("images/corner-fish.webp")} alt="" width="30" height="54" />
+      </footer>
+    </div>
+    <script>
+      import "../scripts/nav.ts";
+    </script>
+  </body>
+</html>

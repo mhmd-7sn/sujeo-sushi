@@ -1,0 +1,64 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CategoryNav from "../../components/CategoryNav.astro";
+import DishPhoto from "../../components/DishPhoto.astro";
+import { allDishes, findDish, neighbors, siteMenu } from "../../lib/menu";
+import { dishUrl, menuUrl } from "../../lib/paths";
+
+export function getStaticPaths() {
+  return allDishes().map((dish) => ({
+    params: { slug: dish.item.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+const dish = findDish(slug ?? "");
+
+if (!dish) {
+  throw new Error(`Unknown dish: ${slug}`);
+}
+
+const { prev, next } = neighbors(dish);
+const title = `${dish.item.name} · ${siteMenu.restaurant}`;
+const description = dish.item.description
+  ? `${dish.item.name}. ${dish.item.description} ${dish.item.price} ${siteMenu.currency}.`
+  : `${dish.item.name}. ${dish.item.price} ${siteMenu.currency}. Prices include 14% VAT.`;
+---
+
+<BaseLayout title={title} description={description} activeSection={dish.section.slug}>
+  <CategoryNav slot="nav" linkMode="menu" activeSection={dish.section.slug} />
+
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href={menuUrl()}>MENU</a>
+    <span class="sep" aria-hidden="true">→</span>
+    <a href={menuUrl(dish.section.slug)}>{dish.section.name}</a>
+    <span class="sep" aria-hidden="true">→</span>
+    <span>{dish.item.name}</span>
+  </nav>
+
+  <article class="detail">
+    <div class="big">
+      <DishPhoto image={dish.item.image} name={dish.item.name} eager variant="detail" />
+    </div>
+    <div class="cat">
+      {dish.section.name}
+      <small lang="ja">{dish.section.japaneseLabel}</small>
+    </div>
+    <h1>{dish.item.name}</h1>
+    <div class="price">{dish.item.price} {siteMenu.currency}</div>
+    <div class="rule" aria-hidden="true"></div>
+    {dish.item.description ? <p class="desc">{dish.item.description}</p> : null}
+    <div class="vat">PRICE INCLUDES 14% VAT</div>
+  </article>
+
+  <nav class="pn" aria-label="Nearby dishes">
+    <a href={dishUrl(prev.slug)}>
+      <span class="lbl"><span class="arrow">←</span> PREVIOUS</span>
+      <span class="nm">{prev.name}</span>
+    </a>
+    <a class="next" href={dishUrl(next.slug)}>
+      <span class="lbl">NEXT <span class="arrow">→</span></span>
+      <span class="nm">{next.name}</span>
+    </a>
+  </nav>
+</BaseLayout>

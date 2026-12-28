@@ -1,0 +1,852 @@
+{
+  "restaurant": "SUJEO",
+  "tagline": "Sushi & Poke Experience",
+  "currency": "EGP",
+  "pricesIncludeVat": true,
+  "vatRate": 0.14,
+  "priceNote": "ALL PRICES ARE INCLUSIVE OF 14% VAT",
+  "footerNote": "ALL PRICES ARE IN EGP AND INCLUDE 14% VAT",
+  "sectionCount": 15,
+  "itemCount": 94,
+  "sections": [
+    {
+      "slug": "soup",
+      "name": "SOUP",
+      "japaneseLabel": "スープ",
+      "pieceCountNote": null,
+      "banner": "images/section-soup.webp",
+      "navThumbnail": "images/nav-thumb-soup.webp",
+      "sourcePage": 2,
+      "items": [
+        {
+          "slug": "tom-yum-seafood-soup",
+          "name": "TOM YUM SEAFOOD SOUP",
+          "price": 319,
+          "description": "A Thai soup with shrimp and crab.",
+          "image": null
+        },
+        {
+          "slug": "tom-yum-creamy-soup",
+          "name": "TOM YUM CREAMY SOUP",
+          "price": 410,
+          "description": "A creamy Thai soup with shrimp and crab.",
+          "image": null
+        },
+        {
+          "slug": "miso-soup",
+          "name": "MISO SOUP",
+          "price": 95,
+          "description": "Japanese miso soup with tofu and wakame.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "salad",
+      "name": "SALAD",
+      "japaneseLabel": "サラダ",
+      "pieceCountNote": null,
+      "banner": "images/section-salad.webp",
+      "navThumbnail": "images/nav-thumb-salad.webp",
+      "sourcePage": 2,
+      "items": [
+        {
+          "slug": "avocado-salmon-salad",
+          "name": "AVOCADO SALMON SALAD",
+          "price": 428,
+          "description": "Fresh salmon and avocado with sweet chili sauce.",
+          "image": null
+        },
+        {
+          "slug": "crab-shrimp-salad",
+          "name": "CRAB & SHRIMP SALAD",
+          "price": 314,
+          "description": "Crab, shrimp, and caviar.",
+          "image": null
+        },
+        {
+          "slug": "smoked-salmon-shrimp-salad",
+          "name": "Smoked Salmon & Shrimp Salad",
+          "price": 456,
+          "description": "Smoked salmon and shrimp with spicy mayonnaise.",
+          "image": null
+        },
+        {
+          "slug": "avocado-tuna-salad",
+          "name": "Avocado Tuna Salad",
+          "price": 428,
+          "description": "Fresh tuna and avocado with sweet chili sauce.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "noodles",
+      "name": "NOODLES",
+      "japaneseLabel": "麺類",
+      "pieceCountNote": null,
+      "banner": "images/banner-noodles.webp",
+      "navThumbnail": "images/nav-thumb-noodles.webp",
+      "sourcePage": 3,
+      "items": [
+        {
+          "slug": "salmon-noodles",
+          "name": "SALMON NOODLES",
+          "price": 365,
+          "description": "Salmon fillet and vegetables tossed in soy sauce.",
+          "image": "images/dish-noodles-salmon.webp"
+        },
+        {
+          "slug": "shrimp-noodles",
+          "name": "SHRIMP NOODLES",
+          "price": 353,
+          "description": "Shrimp and vegetables tossed in soy sauce.",
+          "image": "images/dish-noodles-shrimp.webp"
+        },
+        {
+          "slug": "beef-noodles",
+          "name": "BEEF NOODLES",
+          "price": 342,
+          "description": "Beef and vegetables tossed in soy sauce.",
+          "image": "images/dish-noodles-beef.webp"
+        },
+        {
+          "slug": "chicken-noodles",
+          "name": "CHICKEN NOODLES",
+          "price": 319,
+          "description": "Chicken and vegetables tossed in soy sauce.",
+          "image": "images/dish-noodles-chicken.webp"
+        },
+        {
+          "slug": "vegetable-noodles",
+          "name": "VEGETABLE NOODLES",
+          "price": 182,
+          "description": "Fresh vegetables tossed in soy sauce.",
+          "image": "images/dish-noodles-vegetable.webp"
+        }
+      ],
+      "bannerMobile": "images/banner-noodles-mobile.webp"
+    },
+    {
+      "slug": "fried-rice",
+      "name": "FRIED RICE",
+      "japaneseLabel": "チャーハン",
+      "pieceCountNote": null,
+      "banner": "images/banner-fried-rice.webp",
+      "navThumbnail": "images/nav-thumb-friedrice.webp",
+      "sourcePage": 4,
+      "items": [
+        {
+          "slug": "salmon-fried-rice",
+          "name": "SALMON FRIED RICE",
+          "price": 353,
+          "description": "Fried rice with salmon fillet and vegetables.",
+          "image": "images/dish-fried-rice-salmon.webp"
+        },
+        {
+          "slug": "beef-fried-rice",
+          "name": "BEEF FRIED RICE",
+          "price": 331,
+          "description": "Fried rice with beef and vegetables.",
+          "image": "images/dish-fried-rice-beef.webp"
+        },
+        {
+          "slug": "veggie-fried-rice",
+          "name": "VEGGIE FRIED RICE",
+          "price": 171,
+          "description": "Fried rice with fresh vegetables.",
+          "image": null
+        },
+        {
+          "slug": "shrimp-fried-rice",
+          "name": "SHRIMP FRIED RICE",
+          "price": 342,
+          "description": "Fried rice with shrimp and vegetables.",
+          "image": "images/dish-fried-rice-shrimp.webp"
+        },
+        {
+          "slug": "chicken-fried-rice",
+          "name": "CHICKEN FRIED RICE",
+          "price": 308,
+          "description": "Fried rice with chicken and vegetables.",
+          "image": null
+        }
+      ],
+      "bannerMobile": "images/banner-fried-rice-mobile.webp"
+    },
+    {
+      "slug": "sashimi",
+      "name": "SASHIMI",
+      "japaneseLabel": "刺身",
+      "pieceCountNote": null,
+      "banner": "images/section-sashimi.webp",
+      "navThumbnail": "images/nav-thumb-sashimi.webp",
+      "sourcePage": 4,
+      "items": [
+        {
+          "slug": "sashimi-salmon",
+          "name": "SASHIMI SALMON (4 PCS)",
+          "price": 262,
+          "description": "Fresh salmon slices",
+          "image": null
+        },
+        {
+          "slug": "seared-salmon-sashimi",
+          "name": "SEARED SALMON SASHIMI (4 PCS)",
+          "price": 262,
+          "description": "Lightly seared salmon slices.",
+          "image": null
+        },
+        {
+          "slug": "sashimi-tuna",
+          "name": "SASHIMI TUNA (4 PCS)",
+          "price": 251,
+          "description": "Fresh tuna slices",
+          "image": null
+        },
+        {
+          "slug": "seared-tuna-sashimi",
+          "name": "SEARED TUNA SASHIMI (4 PCS)",
+          "price": 251,
+          "description": "Lightly seared tuna slices.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "nigiri",
+      "name": "NIGIRI",
+      "japaneseLabel": "にぎり",
+      "pieceCountNote": null,
+      "banner": "images/section-nigiri.webp",
+      "navThumbnail": "images/nav-thumb-nigiri.webp",
+      "sourcePage": 5,
+      "items": [
+        {
+          "slug": "nigiri-salmon",
+          "name": "NIGIRI SALMON",
+          "price": 51,
+          "description": "Fresh salmon served over seasoned rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-salmon-avocado",
+          "name": "NIGIRI SALMON AVOCADO",
+          "price": 56,
+          "description": "Salmon and avocado served over rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-crab",
+          "name": "NIGIRI CRAB",
+          "price": 33,
+          "description": "Crab meat served over seasoned rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-smoked-salmon",
+          "name": "NIGIRI SMOKED SALMON",
+          "price": 59,
+          "description": "Smoked salmon served over rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-tuna",
+          "name": "NIGIRI TUNA",
+          "price": 44,
+          "description": "Fresh tuna served over seasoned rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-seared-tuna",
+          "name": "NIGIRI SEARED TUNA",
+          "price": 44,
+          "description": "Lightly seared tuna served over rice",
+          "image": null
+        },
+        {
+          "slug": "nigiri-shrimp",
+          "name": "NIGIRI SHRIMP",
+          "price": 44,
+          "description": "Cooked shrimp served over seasoned rice.",
+          "image": null
+        },
+        {
+          "slug": "nigiri-shrimp-tempura",
+          "name": "NIGIRI SHRIMP TEMPURA",
+          "price": 44,
+          "description": "Crispy tempura shrimp served over rice.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "hoso-maki",
+      "name": "HOSO MAKI",
+      "japaneseLabel": "巻き寿司",
+      "pieceCountNote": "PRICES ARE FOR 6 PIECES ONLY",
+      "banner": "images/section-hoso-maki.webp",
+      "navThumbnail": "images/nav-thumb-hoso.webp",
+      "sourcePage": 5,
+      "items": [
+        {
+          "slug": "hoso-avocado",
+          "name": "HOSO AVOCADO",
+          "price": 72,
+          "description": "Avocado and rice wrapped in nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-crab-tempura",
+          "name": "HOSO CRAB TEMPURA",
+          "price": 79,
+          "description": "Crab tempura, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-crab",
+          "name": "HOSO CRAB",
+          "price": 79,
+          "description": "Crab, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-salmon",
+          "name": "HOSO SALMON",
+          "price": 147,
+          "description": "Salmon, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-shrimp-tempura",
+          "name": "HOSO SHRIMP TEMPURA",
+          "price": 124,
+          "description": "Shrimp tempura, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-tuna",
+          "name": "HOSO TUNA",
+          "price": 136,
+          "description": "Red tuna, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-shrimp",
+          "name": "HOSO SHRIMP",
+          "price": 136,
+          "description": "Shrimp, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "hoso-caviar",
+          "name": "HOSO CAVIAR",
+          "price": 200,
+          "description": "Caviar, rice and nori.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "oshi",
+      "name": "OSHI",
+      "japaneseLabel": "押し寿司",
+      "pieceCountNote": "PRICES ARE FOR 3 PIECES ONLY",
+      "banner": "images/section-oshi.webp",
+      "navThumbnail": "images/nav-thumb-oshi.webp",
+      "sourcePage": 6,
+      "items": [
+        {
+          "slug": "oshi-salmon",
+          "name": "OSHI SALMON",
+          "price": 165,
+          "description": "Salmon, rice and cheese.",
+          "image": null
+        },
+        {
+          "slug": "oshi-shrimp-tempura",
+          "name": "OSHI SHRIMP TEMPURA",
+          "price": 154,
+          "description": "Shrimp tempura, rice and cheese.",
+          "image": null
+        },
+        {
+          "slug": "oshi-tuna",
+          "name": "OSHI TUNA",
+          "price": 154,
+          "description": "Fresh tuna served on sushi rice",
+          "image": null
+        },
+        {
+          "slug": "dynamite-oshi",
+          "name": "DYNAMITE OSHI",
+          "price": 227,
+          "description": "Tuna, rice and cheese.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "sujeo-signature",
+      "name": "SUJEO SIGNATURE",
+      "navLabel": "SIGNATURE",
+      "japaneseLabel": "シグネチャ",
+      "pieceCountNote": "PRICES ARE FOR 4 PIECES ONLY",
+      "banner": "images/section-signature.webp",
+      "navThumbnail": "images/nav-thumb-signature.webp",
+      "sourcePage": 6,
+      "items": [
+        {
+          "slug": "natus-roll",
+          "name": "NATUS ROLL",
+          "price": 170,
+          "description": "Shrimp, natus, avocado and cheese.",
+          "image": null
+        },
+        {
+          "slug": "grilled-salmon",
+          "name": "GRILLED SALMON",
+          "price": 279,
+          "description": "Shrimp, salmon, avocado and crab.",
+          "image": null
+        },
+        {
+          "slug": "loky-roll",
+          "name": "LOKY ROLL",
+          "price": 261,
+          "description": "Crab, Avocado, Caviar and Truffle Mayo.",
+          "image": null
+        },
+        {
+          "slug": "joya-tuna",
+          "name": "JOYA TUNA",
+          "price": 113,
+          "description": "Smoked salmon, tuna and cheese.",
+          "image": null
+        },
+        {
+          "slug": "joya-salmon",
+          "name": "JOYA SALMON",
+          "price": 113,
+          "description": "Smoked salmon, salmon and cheese.",
+          "image": null
+        },
+        {
+          "slug": "joya-shrimp-tempura",
+          "name": "JOYA SHRIMP Tempura",
+          "price": 113,
+          "description": "Smoked salmon, shrimp and cheese.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "ura",
+      "name": "URA",
+      "japaneseLabel": "裏巻き",
+      "pieceCountNote": "PRICES ARE FOR 5 PIECES ONLY",
+      "banner": "images/section-ura-1.webp",
+      "navThumbnail": "images/nav-thumb-ura.webp",
+      "sourcePage": 7,
+      "items": [
+        {
+          "slug": "ura-salmon",
+          "name": "URA SALMON",
+          "price": 136,
+          "description": "Salmon, avocado and rice topped with white sesame.",
+          "image": null
+        },
+        {
+          "slug": "ura-tuna",
+          "name": "URA TUNA",
+          "price": 124,
+          "description": "Tuna, avocado and rice topped with white sesame.",
+          "image": null
+        },
+        {
+          "slug": "ura-shrimp-tempura",
+          "name": "URA SHRIMP TEMPURA",
+          "price": 101,
+          "description": "Shrimp tempura, avocado and rice topped with white sesame.",
+          "image": null
+        },
+        {
+          "slug": "new-style-california",
+          "name": "NEW STYLE CALIFORNIA",
+          "price": 147,
+          "description": "Crab, caviar, cucumber and rice topped with white sesame.",
+          "image": null
+        },
+        {
+          "slug": "california",
+          "name": "CALIFORNIA",
+          "price": 101,
+          "description": "Crab, avocado, cucumber and rice topped with white sesame.",
+          "image": null
+        },
+        {
+          "slug": "pink-crab",
+          "name": "PINK CRAB",
+          "price": 124,
+          "description": "Crab, shrimp, rice and avocado.",
+          "image": null
+        },
+        {
+          "slug": "philadelphia",
+          "name": "PHILADELPHIA",
+          "price": 181,
+          "description": "Avocado, salmon, smoked salmon and cheese",
+          "image": null
+        },
+        {
+          "slug": "new-style-philadelphia",
+          "name": "NEW STYLE PHILADELPHIA",
+          "price": 193,
+          "description": "Shrimp, smoked salmon and cheese.",
+          "image": null
+        },
+        {
+          "slug": "philly-crispy",
+          "name": "PHILLY CRISPY",
+          "price": 193,
+          "description": "Shrimp, smoked salmon and cheese.",
+          "image": null
+        },
+        {
+          "slug": "spicy-tuna",
+          "name": "SPICY TUNA",
+          "price": 193,
+          "description": "Avocado, tuna and sriracha.",
+          "image": null
+        },
+        {
+          "slug": "green-dragon",
+          "name": "GREEN DRAGON",
+          "price": 193,
+          "description": "Avocado, shrimp and cheese.",
+          "image": null
+        }
+      ],
+      "additionalBanners": [
+        "images/section-ura-2.webp"
+      ]
+    },
+    {
+      "slug": "futo-maki",
+      "name": "FUTO MAKI",
+      "japaneseLabel": "太巻き",
+      "pieceCountNote": "PRICES ARE FOR 5 PIECES ONLY",
+      "banner": "images/section-futo-maki.webp",
+      "navThumbnail": "images/nav-thumb-futo.webp",
+      "sourcePage": 8,
+      "items": [
+        {
+          "slug": "dynamite-salmon",
+          "name": "DYNAMITE SALMON",
+          "price": 250,
+          "description": "Salmon, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "dynamite-shrimp-tempura",
+          "name": "DYNAMITE SHRIMP TEMPURA",
+          "price": 257,
+          "description": "Salmon, shrimp tempura, cheese, rice and nori.",
+          "image": null
+        },
+        {
+          "slug": "dynamite-tuna",
+          "name": "DYNAMITE TUNA",
+          "price": 227,
+          "description": "Red Tuna, Cheese, Rice, Nori, Salmon",
+          "image": null
+        },
+        {
+          "slug": "dynamite-crab",
+          "name": "DYNAMITE CRAB",
+          "price": 193,
+          "description": "Crab, cheese, rice, nori and salmon",
+          "image": null
+        },
+        {
+          "slug": "volcano",
+          "name": "VOLCANO",
+          "price": 215,
+          "description": "Smoked salmon, shrimp, avocado, crab, rice and nori",
+          "image": null
+        },
+        {
+          "slug": "crispy-bermuda",
+          "name": "CRISPY BERMUDA",
+          "price": 215,
+          "description": "Shrimp, Salmon, Avocado, Crispy Rice, Nori",
+          "image": null
+        },
+        {
+          "slug": "golden-bermuda",
+          "name": "GOLDEN BERMUDA",
+          "price": 341,
+          "description": "Shrimp, smoked salmon, avocado, cheese, rice and nori.",
+          "image": null
+        }
+      ]
+    },
+    {
+      "slug": "fried-roll",
+      "name": "FRIED ROLL",
+      "japaneseLabel": "揚げ巻き",
+      "pieceCountNote": "PRICES ARE FOR 5 PIECES ONLY",
+      "banner": "images/section-fried-roll-1-leaf.webp",
+      "navThumbnail": "images/nav-thumb-friedroll.webp",
+      "sourcePage": 9,
+      "items": [
+        {
+          "slug": "spicy-lemon-roll",
+          "name": "SPICY LEMON ROLL (6 PCS)",
+          "price": 193,
+          "description": "Salmon, cheese, shrimp and spicy mayo.",
+          "image": null
+        },
+        {
+          "slug": "new-hot-roll",
+          "name": "NEW HOT ROLL (4 PCS)",
+          "price": 136,
+          "description": "Salmon and shrimp.",
+          "image": null
+        },
+        {
+          "slug": "crispy-shrimp",
+          "name": "CRISPY SHRIMP (4 PCS)",
+          "price": 147,
+          "description": "Shrimp and cheese.",
+          "image": null
+        },
+        {
+          "slug": "spider",
+          "name": "SPIDER (5 PCS)",
+          "price": 147,
+          "description": "Salmon, shrimp and teriyaki sauce.",
+          "image": null
+        },
+        {
+          "slug": "crispy-salmon",
+          "name": "CRISPY SALMON (4 PCS)",
+          "price": 158,
+          "description": "Salmon and cheese.",
+          "image": null
+        },
+        {
+          "slug": "crispy-crab",
+          "name": "CRISPY CRAB (4 PCS)",
+          "price": 113,
+          "description": "Crab and cheese.",
+          "image": null
+        },
+        {
+          "slug": "dragon-salmon",
+          "name": "DRAGON SALMON",
+          "price": 193,
+          "description": "Salmon, avocado and cheese",
+          "image": null
+        },
+        {
+          "slug": "dragon-tuna",
+          "name": "DRAGON TUNA",
+          "price": 181,
+          "description": "Sushi roll topped with tuna",
+          "image": null
+        },
+        {
+          "slug": "hot-dynamite-tuna",
+          "name": "HOT DYNAMITE TUNA",
+          "price": 227,
+          "description": "Spicy tuna roll with dynamite sauce",
+          "image": null
+        },
+        {
+          "slug": "dragon-shrimp",
+          "name": "DRAGON SHRIMP",
+          "price": 170,
+          "description": "Shrimp, avocado and cheese.",
+          "image": null
+        },
+        {
+          "slug": "hot-dynamite-salmon",
+          "name": "HOT DYNAMITE SALMON",
+          "price": 250,
+          "description": "Tuna, salmon and cheese",
+          "image": null
+        },
+        {
+          "slug": "hot-dynamite-crab",
+          "name": "HOT DYNAMITE CRAB",
+          "price": 158,
+          "description": "Crab, salmon and cheese",
+          "image": null
+        }
+      ],
+      "additionalBanners": [
+        "images/section-fried-roll-2.webp"
+      ],
+      "pieceCountNotePlacement": "Printed between the two photo groups; the six items above it carry their own piece counts in the name."
+    },
+    {
+      "slug": "combo",
+      "name": "COMBO",
+      "japaneseLabel": "コンボ",
+      "pieceCountNote": null,
+      "banner": "images/section-combo-1.webp",
+      "navThumbnail": "images/nav-thumb-combo.webp",
+      "sourcePage": 10,
+      "items": [
+        {
+          "slug": "combo-20",
+          "name": "COMBO - 20",
+          "price": 684,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "combo-30",
+          "name": "COMBO - 30",
+          "price": 992,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "combo-40",
+          "name": "COMBO - 40",
+          "price": 1277,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "combo-60",
+          "name": "COMBO - 60",
+          "price": 1847,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "combo-100",
+          "name": "COMBO - 100",
+          "price": 2964,
+          "description": "",
+          "image": null
+        }
+      ],
+      "additionalBanners": [
+        "images/section-combo-2.webp"
+      ]
+    },
+    {
+      "slug": "soft-drinks",
+      "name": "SOFT DRINKS",
+      "japaneseLabel": "ソフトドリンク",
+      "pieceCountNote": null,
+      "banner": null,
+      "navThumbnail": null,
+      "sourcePage": 11,
+      "items": [
+        {
+          "slug": "small-bottled-water",
+          "name": "Small Bottled Water",
+          "price": 34,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "cola",
+          "name": "Cola",
+          "price": 46,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "diet-cola",
+          "name": "Diet Cola",
+          "price": 46,
+          "description": "",
+          "image": null
+        }
+      ],
+      "navLabel": "DRINKS",
+      "navPlaceholder": "images/logo-kanji-bright.webp"
+    },
+    {
+      "slug": "extra",
+      "name": "EXTRA",
+      "japaneseLabel": "エクストラ",
+      "pieceCountNote": null,
+      "banner": null,
+      "navThumbnail": null,
+      "sourcePage": 11,
+      "items": [
+        {
+          "slug": "teriyaki",
+          "name": "Teriyaki",
+          "price": 34,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "spicy-mayonnaise",
+          "name": "Spicy Mayonnaise",
+          "price": 40,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "sriracha",
+          "name": "Sriracha",
+          "price": 40,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "cream-cheese",
+          "name": "Cream Cheese",
+          "price": 68,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "sweet-chili",
+          "name": "Sweet Chili",
+          "price": 29,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "ginger",
+          "name": "Ginger",
+          "price": 29,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "soy-sauce",
+          "name": "Soy Sauce",
+          "price": 29,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "chicken",
+          "name": "Chicken",
+          "price": 80,
+          "description": "",
+          "image": null
+        },
+        {
+          "slug": "shrimp",
+          "name": "Shrimp",
+          "price": 131,
+          "description": "",
+          "image": null
+        }
+      ],
+      "navPlaceholder": "images/logo-kanji-bright.webp"
+    }
+  ]
+}
